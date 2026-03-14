@@ -1,0 +1,75 @@
+body{
+	font-family: sans-serif;
+	margin: 0;
+	background: #f7f7f7;
+}
+
+header{
+	background: #e67e22;
+	color: brown;
+	text-align: center;
+	padding: 20px;
+}
+
+nav ul li a{
+	color: blue;
+	text-decoration: none;
+	padding: 10px;
+}
+
+.banner{
+	background-image:cultural-festival.jpg ;
+	background-size: cover;
+	height: 350px;
+	display: flex;
+	align-items: center;
+	color: brown;
+	font-size: 40px;
+}
+
+.container{
+	max-width: 1000px;
+	margin: auto;
+	padding: 20px;
+}
+
+table{
+	width: 100%;
+	border-collapse: collapse;
+	margin-top: 20px;
+}
+
+table th, table td{
+	border: 1px solid #ccc;
+	padding: 10px;
+}
+
+
+form{
+display: flex;
+flex-direction: column;
+max-width: 400px;
+}
+
+
+
+form input{
+	padding:10px ;
+	margin-bottom: 10px;
+}
+
+button{
+	background: #e67e22;
+	color: white;
+	padding: 10px;
+	border: none;
+}
+
+
+footer{
+	background: #333 ;
+	color: white;
+	text-align: center;
+	padding: 15px;
+	margin-top: 40px;
+}
